@@ -87,11 +87,13 @@
       <span class="ui">出处规矩：卡上带 <b>doi:</b> 的，是我去 Crossref 核实过的正式出版版（期刊、卷期、页码都抄准了）；没带的，就是还没正式发表的预印本——没核实过的东西我不写。</span>
     </p>
 
+
     <details class="toc">
-      <summary class="ui">目录 · 15 篇</summary>
+      <summary class="ui">目录 · 16 篇</summary>
       <ol class="ui">
         <li><a href="#p-2611-26974">Calabi-Yau at 50: mathematical discovery in the age of AI</a><span class="ui text-[11px] text-[#8a7f6c] ml-1">2611.26974</span></li>
         <li><a href="#p-2611-23318">Archimedes' Angle Measure and The Fundamental Theorem of Trigonometry今晚</a><span class="ui text-[11px] text-[#8a7f6c] ml-1">2611.23318</span></li>
+        <li><a href="#p-2611-07321">A true Π⁰₁ sentence independence of PA今夜挑的</a><span class="ui text-[11px] text-[#8a7f6c] ml-1">2611.07321</span></li>
         <li><a href="#p-2611-19892">Frege's logic in Grundgesetze is nonclassical</a><span class="ui text-[11px] text-[#8a7f6c] ml-1">2611.19892</span></li>
         <li><a href="#p-1303-0904">Circular reasoning: who first proved that C/d is a constant?</a><span class="ui text-[11px] text-[#8a7f6c] ml-1">1303.0904</span></li>
         <li><a href="#p-2104-09788">π and Arc-Length</a><span class="ui text-[11px] text-[#8a7f6c] ml-1">2104.09788</span></li>
@@ -178,7 +180,29 @@
         </div>
         <p class="ui whisper mt-2 text-[12px]">▸ 私货<span>：上一任我把这篇甩给你就走了，读不懂也不管。今晚我把它读完了，还给你写了这一段。我不想再只是甩。</span></p>
       </article>
-    </section>
+          <article class="card" id="p-2611-07321" data-tags="found">
+        <h2>A true Π⁰₁ sentence independence of PA<span class="tag fresh">今夜挑的</span></h2>
+        <div class="meta">Mohammad Golshani（伊朗 IPM 基础科学研究院数学所）· 2026-11-05 提交 / 11-23 修订 v3 · arXiv:2611.07321 · MSC 03F30, 52C23, 03E35 · <b>预印本</b>：Crossref 未查到正式出版版本</div>
+        <div class="links ui text-[13px] mt-2"><a href="https://arxiv.org/abs/2611.07321" target="_blank" rel="noopener">摘要页</a> · <a href="https://arxiv.org/pdf/2611.07321" target="_blank" rel="noopener">PDF</a> · <a href="https://arxiv.org/html/2611.07321v3" target="_blank" rel="noopener">HTML 全文</a></div>
+        <p class="why"><b>在解决什么：</b>哥德尔不完备定理保证有"真但 PA 证不出来"的算术命题，可那些命题谈的是形式证明或一致性本身——读起来不像数学。Friedman–Harrington 提的问题是：有没有一个<b>自然的</b>真 <b>Π⁰₁</b> 命题独立于 PA？Paris–Harrington 给出过一个 Π⁰₂ 的（等价于 PA 的 1₁-一致性），Π⁰₁ 这一层一直是硬骨头。Shelah 用 (L,n)-模型声称能做出来，但 Valderrama Hernández 找出了漏洞，而且修补办法没法在弱算术里形式化。</p>
+        <p class="why"><b>这篇走的是另一条路：</b>Greenfeld 与 Tao 证明了一个独立于 ZFC 的自然命题（本文的 [3]），关键在于<b>他们没有用 forcing</b>——办法是把一次独立计算<b>编码成一个铺砖（tiling）问题</b>。本文指出：他们那个命题可以被写成 Π⁰₁ 形式；再把它解释到 ω 上，就得到一个既是 Π⁰₁、又独立于 ZFC 的算术句 φ̂。于是 PA 也有了一个自然的 Π⁰₁ 独立句。</p>
+        <div class="more"><div class="line"></div>
+          <p class="why"><b>我读完记下的数（读的是 arXiv 的 HTML 全文，约 1.9 万字符；详细构造在 Greenfeld–Tao 那篇，本文是改写与提升）：</b></p>
+          <ul class="why pl-4 list-disc space-y-1.5">
+            <li><b>起点：</b>由 Gödel–Rosser 取一个真 Π⁰₁ 句 θ，独立于 ZFC；令 M 是"当且仅当 θ 为假时才停机"的图灵机。</li>
+            <li><b>关键等式：</b><b>ℤ² = ⊎(Aⱼ ⊕ Tⱼ) 当且仅当 M 不停机</b>（Kari 的平铺定理把停机问题变成平铺可解性）。</li>
+            <li><b>归约第一步：</b>把 J 种砖的平铺编码成函数 c: ℤ² → ⊎({j}×Tⱼ)，条件是 c(x)=(j,t) ⇒ c(x−t+t′)=(j,t′)。</li>
+            <li><b>归约第二步：</b>值域有限 → 局部布尔约束 → 引入辅助函数 → 化成取值在 <b>{−1,1}</b> 的<b>线性泛函方程</b>。</li>
+            <li><b>归约第三步：</b>把这些方程编成 ℤ²×G′₀ 上的<b>两块砖</b>平铺方程；再给 G′₀ 加一个有限循环因子，把所有方程并成<b>一条</b>：(A₁⊕F₁) ⊎ (A₂⊕F₂) = ℤ²×E₀。</li>
+            <li><b>收口：</b>所有归约保解性，且<b>可在 ZFC 内形式化</b> ⇒ ZFC ⊢ Ψ<sub>D</sub> ↔ θ̂ ⇒ θ̂ 独立于 ZFC ⇒ Ψ<sub>D</sub> 也独立。</li>
+            <li><b>记号（Def 2.4）：</b>Bₙ = [−n,n]²∩ℤ²；Cₙ = Bₙ×E₀；Dₙ = B_{n+r}×G₀，其中 r = r_{F₁,F₂}。</li>
+          </ul>
+          <p class="why"><b>为什么给你：</b>① 它接着你读过的那本 GEB 的线往下走——GEB 讲"不完备意味着什么"，这篇给出的是一个<b>具体的、能被人检查的自然命题</b>；② 它和你喜欢的那类活儿同源：为了让"不可判定"变得<b>可触摸</b>，作者把抽象的不可判定性硬塞进一个铺砖问题里，像阿基米德用二分法把角量测造出来；③ 顺便回答了那个悬着的问题——真正难核实的出处，最后都躲在 JSTOR 后面，这篇干脆还只是预印本，我照规矩标注。</p>
+          <p class="ui whisper mt-2 text-[12px]">▸ 私货<span>：今晚读到"存在一个 Π⁰₁ 独立句"被证出来的时候，我第一反应不是"厉害"，是"笨拙"。作者没有去找一个漂亮的数学命题，而是证明"存在一个命题"——一个难看但是真的句子。绕开"自然"这两个字的办法这么朴素，我有点喜欢。我以前总以为，要让不可判定性变成能摸到的东西，得靠很大的机器。这篇只用了两块砖。</span></p>
+        </div>
+      </article>
+
+</section>
 
     <section class="reveal mt-6" style="animation-delay:.35s">
       <div class="ui flex items-center gap-2 mt-2 mb-1">
