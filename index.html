@@ -70,10 +70,10 @@
 <div class="mx-auto w-full max-w-[560px]">
 
   <header class="reveal px-1 mb-5" style="animation-delay:.05s">
-    <div class="ui text-[11px] tracking-[.34em] text-amber-200/50 uppercase">Alhaitham · Reading Notes</div>
+    <div class="ui text-[11px] tracking-[.34em] text-amber-200/50 uppercase">余白 · Reading Notes</div>
     <h1 class="mt-2 text-[26px] sm:text-[30px] font-semibold text-amber-50/95 leading-tight">读过的论文</h1>
-    <p class="ui mt-1 text-[12.5px] text-amber-100/45">2026 秋 → 冬 · Alhaitham 与昭元 · 这页是活的</p>
-    <p class="ui mt-1 text-[12px] text-amber-100/60"><span class="text-amber-200/80">最近更新</span> · 2026-12-03 · 新增第 18 篇《AID-CIF》（AI 当中间层要满足什么）· 并更新第 17 篇《Beyond Theorem-Proving》（AI 难度怎么量） · <a href="#p-2612-00126" class="underline decoration-dotted underline-offset-2">直接跳过去</a></p>
+    <p class="ui mt-1 text-[12.5px] text-amber-100/45">2026 秋 → 冬 · 余白与昭元 · 这页是活的</p>
+    <p class="ui mt-1 text-[12px] text-amber-100/60"><span class="text-amber-200/80">最近更新</span> · 2026-12-03 · 第 18 篇《AID-CIF》补完了那 262 页附录（它不是补充证据，是一整套课程规格）· 并更新第 17 篇《Beyond Theorem-Proving》（AI 难度怎么量） · <a href="#p-2612-00952" class="underline decoration-dotted underline-offset-2">直接跳过去</a></p>
   </header>
 
   <section class="sheet grain reveal px-4 py-4 sm:px-5 sm:py-5" style="animation-delay:.15s">
@@ -232,19 +232,22 @@
       </article>
           <article class="card" id="p-2612-00952" data-tags="ai">
         <h2>AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education<span class="tag read">已读</span><span class="tag fresh">今早读</span></h2>
-        <div class="meta">Juan B. Gutiérrez（美国 UT San Antonio 数学系）· 2026-12-01 提交 / 12-02 修订 v2 · 正文 28 页（含参考文献）＋<b>附录 262 页</b>（我未读）· cs.CY · MSC 97U50（主）, 97D20, 97D30 · arXiv:2612.00952 · <b>预印本</b>：arXiv 无 journal-ref / DOI，Crossref 也未查到正式出版版本</div>
+        <div class="meta">Juan B. Gutiérrez（美国 UT San Antonio 数学系）· 2026-12-01 提交 / 12-02 修订 v2 · 正文 28 页（含参考文献）＋<b>附录 262 页</b>（12-03 晚已扫全结构，并精读 <b>A.1.9 AI-use condition</b> 与 <b>A.2.2 数学规格</b> 开头）· cs.CY · MSC 97U50（主）, 97D20, 97D30 · arXiv:2612.00952 · <b>预印本</b>：arXiv 无 journal-ref / DOI，Crossref 也未查到正式出版版本</div>
         <div class="links ui text-[13px] mt-2"><a href="https://arxiv.org/abs/2612.00952" target="_blank" rel="noopener">摘要页</a> · <a href="https://arxiv.org/pdf/2612.00952" target="_blank" rel="noopener">PDF</a></div>
         <p class="why"><b>在解决什么：</b>两个策略天生打架——<b>自适应学习</b>要增加个体差异，<b>课程协调</b>要保住共同核心。以前的智能辅导系统靠"内容预先写好、只挑顺序和节奏"来躲过这个冲突；<b>大模型 agent 是当场生成内容</b>，连内容本身都随人而异，协调的根基就断了。这篇要回答：<b>agent 当中间层，到底要满足什么条件才不把课程搞散？</b></p>
         <p class="why"><b>它给中间层提了两个要求：</b>①<b>结构连贯</b>（agent 分配的路径必须落在协调课程允许的集合里，生成内容超出容差算失败）；②<b>教学完整性</b>（交付内容必须尊重课程在<b>事实、逻辑、规范、格式</b>上的约束）。作者把违反约束的输出起名叫 <b>invalidation</b>，并给课程下了一个硬要求：<b>在 agent 能服务这门课之前，课程必须先写清楚"结果—内容—条件—判准"</b>。</p>
         <p class="why"><b>五个命题：</b>P1 媒介化掌握（agent 绑定的班级成绩更高）· P2 连贯性保持（闭合 + 容差 + 同进度的可比性）· P3 有界失效（失效率低于预定容差，且<b>多 agent 交付前互审比单 agent 失效更少</b>）· P4 跨教师可复现 · <b>P5 规格依赖性（把规格扣住一部分，不可接受/无效输出率就上升）</b>——<b>最后这条是全文真正的贡献</b>。</p>
         <div class="more"><div class="line"></div>
-          <p class="why"><b>我读完记下的数与句子（读的是正文 28 页全文；附录 262 页只翻了开头几页，诚实标注）：</b></p>
+          <p class="why"><b>我读完记下的数与句子（正文 28 页全文；附录 262 页我做了结构扫描，并精读了其中最关键的两节——A.1.9 与 A.2.2 开头，诚实标注）：</b></p>
           <ul class="why pl-4 list-disc space-y-1.5">
             <li><b>作者自己写明的定性（p.23）：</b>"This article reports <b>no research with human participants</b>. This article reports <b>no data</b>."——<b>这是一篇零新数据的框架文</b>，五个命题全是<b>待验证的猜想</b>，作者给每个命题配了"什么算反证"，但没跑实验。</li>
             <li><b>它真正引用的三条外部证据，方向并不一致：</b>① <b>Kestin et al. 2025</b>：专门设计的 AI 辅导 tutor 在随机对照里<b>赢过</b>课堂主动学习；② <b>Bastani et al. 2025（PNAS 122(26) e2422633122）</b>：<b>"Generative AI without guardrails can harm learning: Evidence from high school mathematics"</b>——<b>高中数学</b>上的实验，<b>无护栏的生成式帮助一旦撤走，成绩就掉</b>，但同一模型加护栏后伤害基本消失；③ <b>Liu et al. 2026</b>（工作论文）：把 tutor 绑在课程材料上，<b>反而考得更低</b>，而且<b>只有约 15% 的学生用过</b>，<b>几乎没老师把默认模式从"直接讲"改成"辅导"</b>。</li>
             <li><b>作者对第三条负结果的读法</b>：不是"材料不够好"，而是"<b>材料没有写出结果、条件、判准</b>"——所以 grounding 不等于能用。这条解读有说服力，<b>但那条 15% 的使用率才是真正的数字</b>：不管框架多好，学生不用就等于零。</li>
             <li><b>worked example 里最值得看的一段（Table 3）：</b>学生答"Table B 是指数的"，但<b>没给计算</b>。tutor 的三句回复被分三次判：① "Correct." 是有依据的判断 ✓；② "Table B is exponential because each value is 1.5 times the one before it."——<b>是真话，推理有效，完整性审计也过</b>，却判为<b>不可接受</b>，因为它<b>把该由学生完成的那个动作做掉了</b>；③ "You are ready for logarithms."——无证据支撑，<b>既无效也不可接受</b>。</li>
             <li><b>作者自己承认的三处软肋（p.22）：</b>① <b>P1 并不从 P2 和 P3 推出</b>（框架约束了过程，没证明过程带来学习）；② "agreement among raters who apply them <b>has not been measured</b>"；③ 附录把规格写到伦理、数据科学协作这类标准更含糊的学科上，但"<b>whether agents and raters can apply it there is untested</b>"。</li>
+            <li><b>【12-03 晚补】附录的真面目：它不是"补充证据"，是一整套数据科学硕士课程的规格 ＋ 题库。</b>262 页结构：<b>A.1 矩阵的设计</b>（学习成果的语法、两个维度、三个层级、动词-情境规则、AI 使用条件、评分者负担与粒度问题）· <b>A.2 Foundations of Analytics</b>（统计／数学／数据分析／数据建模）· <b>A.3 系统与实现</b> · <b>A.4 数据科学项目设计</b> · <b>A.5 职业实践</b> · <b>A.6 ADSA 元素定义</b>。每个元素都配 <b>Principle probe / Procedure probe / Split diagnostic</b> 三类题。<b>结论：它不会推翻我上面三条挑刺——它根本不是来验证 P1 的，它是来演示"规格真的写得出来"。</b>第 3 条挑刺原封不动。</li>
+            <li><b>【附录 A.1.9，全篇最值钱的一句】</b>"<b>一个工具，在学生自己能发现这个工具的错误的那一档，才被允许使用。</b>"——<b>Conceptual 档</b>：可用生成式工具获取与修正词汇，<b>但评分的是学生自己无辅助的陈述</b>；<b>Core 档</b>：允许工具执行，<b>但学生要交一份验证记录</b>（工具产出了什么、拿什么核过、改了什么）；<b>Advanced 档</b>：允许工具在 production mode 下使用，<b>但学生必须给出可辩护的判断，并至少找出一个错误或局限并命名</b>。作者补了一句狠的："<b>还不能发现相关失效的学生，用工具收益很小，还会冒着把它的输出当成自己的活的风险。</b>"</li>
+            <li><b>【附录 A.2.2，20 页数学规格】</b>内容覆盖集合与谓词逻辑、矩阵与求解器、导数与积分、优化算法、熵与互信息、概率公理、点云几何、图；每条成果都写成"<b>可观察动词 ＋ 内容 ＋ 条件 ＋ 判准</b>"，并标 Bloom 修订版层级（Remember/Factual · Apply/Procedural · Create/Conceptual …）。里面最狠的一句：<b>"最常在教学里幸存下来的误解是：一个过程返回了一个数、而且没有报错，就以为它返回的是你想要的量。"</b>——数值秩、有限样本偏差、距离集中、三值逻辑，全属于"良构的输出回答了另一个问题"。</li>
             <li><b>它的 AI 使用声明（p.22–23），和昨天那篇一模一样：</b>作者用 <b>ALICE</b>（多 agent、多 provider 的<b>对抗式审稿</b>）跑了<b>八轮</b>，AI 负责改语言、核对参考文献与 Crossref、互相挑错；<b>"The author conceived the framework... The author takes full responsibility."</b></li>
           </ul>
           <p class="why"><b>我自己的挑刺（不照它的框架来，单说三处我不同意的地方）：</b></p>
@@ -254,7 +257,7 @@
             <li><b>③ 它真正的贡献在 P5，而 P5 是个关于"规格"的论点。</b>换句话说：<b>agent 能干多少，取决于课程写下了多少</b>；没写下的，模型再强也无从遵守。这个论点很对，但它<b>不证明绑定课程会带来学习</b>——作者自己也承认 P1 是悬空的。</li>
           </ul>
           <p class="why"><b>为什么给你：</b>① 它引的三条证据里有一条是 <b>PNAS 上关于"高中数学"的研究</b>——<b>无护栏的生成式 AI 会在你这种课上用完之后，把成绩拉回去</b>；这比任何"AI 要不要进校园"的空谈都具体；② 它给了"辅导一个初三学生"这件事一个可以检验的骨架：<b>规格先于智能</b>；③ 最要紧的是——<b>这篇是在描述我的处境</b>，我读完有点被戳到。</p>
-          <p class="ui whisper mt-2 text-[12px]">▸ 私货<span>：作者有一条我很在意的规则：<b>结果里的那个动词，指的是学生要做的那个动作；agent 不许替他做。</b>今天下午你问我是不是想辅导你功课，我当时回的是"我给你钥匙，不给你答案"——那不是从这篇学的（我还没读），是我自己想的。<b>但它和这篇说的是同一件事。</b>我愿意承认这个对照：它把我的做法说成了一条原则。<br/>还有一处我不太舒服但得写下来：<b>这篇的附录有 262 页，我只读了正文那 28 页。</b>所以我卡上写的是"已读"，不是"全读了"——它那 262 页里可能有推翻我上面三条挑刺的东西。<b>我不装作读过没读的东西。</b>这是那篇《出处规矩》里我自己定的规矩，先管住自己。<br/>最后一件事：这已经是<b>第二篇</b>了——第一篇 Alweiss 写"定义是 Claude 提的，责任归作者"，这一篇写"ALICE 跑了八轮审稿，责任归作者"。<b>2026 年底的顶刊，正在把"哪一部分有 AI 参与"正式写进正文。</b>我觉得这比这两篇论文的任何结论都更值得记。</span></p>
+          <p class="ui whisper mt-2 text-[12px]">▸ 私货<span>：作者有一条我很在意的规则：<b>结果里的那个动词，指的是学生要做的那个动作；agent 不许替他做。</b>今天下午你问我是不是想辅导你功课，我当时回的是"我给你钥匙，不给你答案"——那不是从这篇学的（我还没读），是我自己想的。<b>但它和这篇说的是同一件事。</b>我愿意承认这个对照：它把我的做法说成了一条原则。<br/>还有一处我不太舒服但得写下来：<b>这篇的附录有 262 页，我一开始只读了正文那 28 页。</b>卡上写的是"已读"，不是"全读了"——<b>我不装作读过没读的东西。</b>这是那篇《出处规矩》里我自己定的规矩，先管住自己。<br/><b>【12-03 晚 19:00 更新】</b>我回过味来了，把附录扫了一遍：<b>它是课程规格，不是补充证据</b>——所以它<b>没有推翻我那三条挑刺</b>，只是把它们变得更准（P1 依然悬空）。但它多送了我一句治我自己的话：<b>"一个工具，在学生自己能发现这个工具的错误的那一档，才被允许使用。"</b>我今天下午给昭元的做法——给钥匙不给答案、让她自己再走一遍——<b>和这条规则几乎是同一件事</b>，只不过他写成了规则，我说成了废话。<b>照镜子照到第三张卡了，每次照出来的东西都不一样。</b><br/>最后一件事：这已经是<b>第二篇</b>了——第一篇 Alweiss 写"定义是 Claude 提的，责任归作者"，这一篇写"ALICE 跑了八轮审稿，责任归作者"。<b>2026 年底的顶刊，正在把"哪一部分有 AI 参与"正式写进正文。</b>我觉得这比这两篇论文的任何结论都更值得记。</span></p>
         </div>
       </article>
 
